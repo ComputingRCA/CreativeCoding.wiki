@@ -1,0 +1,35 @@
+# Audio
+## Physical
+* Bela
+* OSC
+
+## Code based
+* openFrameworks
+* Faust
+* Tidal Cycles
+* SuperCollider
+
+## Visual coding
+* MaxMSP
+* PureData
+
+## Music Production
+* Ableton
+* VCV Rack
+
+# [Spatial Audio](https://github.com/XRRCA/SpatLab/wiki)
+
+# Visual
+## Physical
+* Azure Kinect
+* MadMapper
+## Visual coding
+* TouchDesigner
+* MaxMSP
+* Resolume
+
+## Code based
+* P5.js
+* Processing
+
+# [AI / ML](https://github.com/XRRCA/AIML/wiki/Links)
