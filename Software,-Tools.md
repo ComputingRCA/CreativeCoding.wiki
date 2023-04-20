@@ -1,3 +1,19 @@
+# Physical Computing
+## Platforms
+* Arduino
+* Raspberry Pi
+* Bela
+* Teensy
+
+## Sensors
+* Bela Trill
+* BareConductive
+
+## Tools
+* PlatformIO
+* Tinkercad
+* Wokwi
+
 # Audio
 ## Physical
 * Bela
