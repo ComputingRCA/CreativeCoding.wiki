@@ -1,3 +1,5 @@
+Unless otherwise noted, all resources noted here are free.
+
 # Reading 
 * [Live Coding: A User's Manual](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/13770/oa.epub) by MIT Press
 
