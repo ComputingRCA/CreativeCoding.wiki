@@ -1,1 +1,7 @@
-Welcome to the CreativeCoding wiki!
+# Creative Coding
+Creative coding is an artistic practice with code as its medium. In the same way that painting is an artistic pursuit with paint as its material, creative coding is an artistic pursuit with code as its material. Coding isn't often associated with artist pursuits, so the word creative is appended to decenter creative coding from computer science, engineering, and STEM.
+
+# Examples
+There are extensive examples for common tasks and technologies prepared by the RCA:
+* Javascript (p5js, html, nodejs): [XRRCA/js-examples](github.com/xrrca/js-examples/)
+* TouchDesigner: [XRRCA/touchdesigner-examples](github.com/xrrca/touchdesigner-examples/)
