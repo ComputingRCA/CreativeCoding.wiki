@@ -17,6 +17,7 @@
 # Audio
 ## Physical
 * Bela
+* [Daisy](https://github.com/electro-smith/DaisySP)
 * OSC
 
 ## Code based
