@@ -50,3 +50,7 @@
 * Processing
 
 # [AI / ML](https://github.com/XRRCA/AIML/wiki/Links)
+
+# Print
+* [Spectrolite](https://spectrolite.app/)
+* p5.riso
