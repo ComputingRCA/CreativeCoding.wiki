@@ -1,56 +1,71 @@
 # Physical Computing
+
 ## Platforms
-* Arduino
-* Raspberry Pi
-* Bela
-* Teensy
+
+- Arduino
+- Raspberry Pi
+- Bela
+- Teensy
 
 ## Sensors
-* Bela Trill
-* BareConductive
+
+- Bela Trill
+- BareConductive
 
 ## Tools
-* PlatformIO
-* Tinkercad
-* Wokwi
+
+- PlatformIO
+- Tinkercad
+- Wokwi
 
 # Audio
+
 ## Physical
-* Bela
-* [Daisy](https://github.com/electro-smith/DaisySP)
-* OSC
+
+- Bela
+- [Daisy](https://github.com/electro-smith/DaisySP)
+- OSC
 
 ## Code based
-* openFrameworks
-* Faust
-* Tidal Cycles
-* SuperCollider
+
+- openFrameworks
+- Faust
+- Tidal Cycles
+- SuperCollider
 
 ## Visual coding
-* MaxMSP
-* PureData
+
+- MaxMSP
+- PureData
 
 ## Music Production
-* Ableton
-* VCV Rack
+
+- Ableton
+- VCV Rack
 
 # [Spatial Audio](https://github.com/XRRCA/SpatLab/wiki)
 
 # Visual
+
 ## Physical
-* Azure Kinect
-* MadMapper
+
+- Azure Kinect
+- MadMapper
+
 ## Visual coding
-* TouchDesigner
-* MaxMSP
-* Resolume
+
+- TouchDesigner
+- MaxMSP
+- Resolume
 
 ## Code based
-* P5.js
-* Processing
+
+- P5.js
+- Processing
 
 # [AI / ML](https://github.com/XRRCA/AIML/wiki/Links)
 
 # Print
-* [Spectrolite](https://spectrolite.app/)
-* p5.riso
+
+- [Spectrolite](https://spectrolite.app/)
+- p5.riso
