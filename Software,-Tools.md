@@ -12,6 +12,11 @@
 - Bela Trill
 - BareConductive
 
+## Cameras
+
+- Azure Kinect
+- [OAK-D S2](https://shop.luxonis.com/products/oak-d-s2?_pos=2&_psq=oak-d-s&_ss=e&_v=1.0) from OpenCV
+
 ## Tools
 
 - PlatformIO
