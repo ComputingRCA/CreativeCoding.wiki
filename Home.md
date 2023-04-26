@@ -6,8 +6,8 @@ Creative coding is an artistic practice with code as its medium. In the same way
 
 There are extensive examples for common tasks and technologies prepared by the RCA:
 
-- Javascript (p5js, html, nodejs): [XRRCA/js-examples](github.com/xrrca/js-examples/)
-- TouchDesigner: [XRRCA/touchdesigner-examples](github.com/xrrca/touchdesigner-examples/)
+- Javascript (p5js, html, nodejs): [XRRCA/CreativeCoding js](../../tree/main/js)
+- TouchDesigner: [XRRCA/CreativeCoding touchdesigner](../../tree/main/touchdesigner)
 
 In the spirit of open source, many creative coders also publish their work freely online:
 
