@@ -12,3 +12,10 @@ Unless otherwise noted, all resources noted here are free.
 # Files & Snippets
 
 - [Shadertoy2TD](https://derivative.ca/community-post/asset/shadertoy2td-convert-shadertoy-url-touchdesigner-network/67490), a tool for converting GLSL shaders from Shadertoy into TouchDesigner networks
+
+# Fonts
+
+- [Velvetyne](https://velvetyne.fr/), an open source type foundry
+- [FontShare](https://www.fontshare.com/), free fonts from Indian Type Foundry
+- [Collletivo](https://www.collletttivo.it/), an Italian type foundry releasing open source typefaces
+- [freefaces.gallery](https://www.freefaces.gallery/), a curated selection of free fonts
