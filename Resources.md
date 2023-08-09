@@ -4,6 +4,7 @@ Unless otherwise noted, all resources noted here are free.
 
 - [Live Coding: A User's Manual](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/13770/oa.epub) by MIT Press
 - [The Book of Shaders](https://thebookofshaders.com/), an interactive introduction to shaders
+- [Introduction to TouchDesigner eBook](https://nvoid.gitbooks.io/introduction-to-touchdesigner/content/)
 
 # Courses
 
@@ -19,3 +20,8 @@ Unless otherwise noted, all resources noted here are free.
 - [FontShare](https://www.fontshare.com/), free fonts from Indian Type Foundry
 - [Collletivo](https://www.collletttivo.it/), an Italian type foundry releasing open source typefaces
 - [freefaces.gallery](https://www.freefaces.gallery/), a curated selection of free fonts
+
+# Tutorials
+
+- [Visualizing Sound: A Beginner’s Guide to Using TouchDesigner with Live](https://www.ableton.com/en/blog/visualizing-sound-a-beginners-guide-to-using-touchdesigner-with-live/)
+- [TouchDesigner example files with YouTube tutorials](https://github.com/exsstas/TD-tutorials)
