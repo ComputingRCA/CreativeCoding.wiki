@@ -12,19 +12,19 @@ This wiki is split into 3 different sections:
 
 An introduction to creative coding...
 
-- Fundamentals & Concepts
-- Coding Basics
+- [Fundamentals & Concepts](Fundamentals-&-Concepts)
+- [Coding Basics](Coding-Basics)
 
 An overview of different focuses of creative coding...
 
-- Physical Computing
-- Interaction Design
-- Generative Visuals
+- [Physical Computing](Physical-Computing)
+- [Interaction Design](Interaction-Design)
+- [Generative Visuals](Generative-Visuals)
 
 ... and resources and reference materials
 
-- Examples
-- Notable Art
-- Resources
-- Tools & Software
-- Technical Support
+- [Examples](Examples)
+- [Notable Art](Notable-Art)
+- [Resources](Resources)
+- [Tools & Software](Tools-&-Software)
+- [Technical Support](Technical-Support)
