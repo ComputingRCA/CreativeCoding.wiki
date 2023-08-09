@@ -1,17 +1,30 @@
-# Creative Coding
+Welcome to the RCA XR Creative Coding wiki!
+
+_This repository is managed by the XR team at the Royal College of Art._
+
+# What is Creative Coding?
 
 Creative coding is an artistic practice with code as its medium. In the same way that painting is an artistic pursuit with paint as its material, creative coding is an artistic pursuit with code as its material. Coding isn't often associated with artist pursuits, so the word creative is appended to decenter creative coding from computer science, engineering, and STEM.
 
-# Examples
+# Getting started
 
-There are extensive examples for common tasks and technologies prepared by the RCA:
+This wiki is split into 3 different sections:
 
-- Javascript (p5js, html, nodejs): [XRRCA/CreativeCoding js](../tree/main/js)
-- TouchDesigner: [XRRCA/CreativeCoding touchdesigner](../tree/main/touchdesigner)
+An introduction to creative coding...
 
-In the spirit of open source, many creative coders also publish their work freely online:
+- Fundamentals & Concepts
+- Coding Basics
 
-- [p5js sketches from @aferriss](https://editor.p5js.org/aferriss/sketches)
-- [YouTube tutorials from @jeffkthompson](https://www.youtube.com/@jeffkthompson/videos)
-- [The Coding Train, a YouTube channel and learning resource](https://thecodingtrain.com/)
-- [NYU ITP Physical Computing Labs](https://itp.nyu.edu/physcomp/labs/)
+An overview of different focuses of creative coding...
+
+- Physical Computing
+- Interaction Design
+- Generative Visuals
+
+... and resources and reference materials
+
+- Examples
+- Notable Art
+- Resources
+- Tools & Software
+- Technical Support
