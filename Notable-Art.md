@@ -10,8 +10,7 @@ https://www.tate.org.uk/art/artists/nam-june-paik-6380
 
 # Schools & Collectives
 
+- [UAL Creative Computing Institute](https://www.arts.ac.uk/creative-computing-institute)
 - [MIT's Center for Advanced Visual Studies](http://act.mit.edu/cavs)
-
 - [School for Poetic Computation](https://sfpc.study/)
-
 - [The Recurse Center](https://www.recurse.com/)
