@@ -14,6 +14,7 @@ https://www.tate.org.uk/art/artists/nam-june-paik-6380
 - [School for Poetic Computation](https://sfpc.study/)
 - [The Recurse Center](https://www.recurse.com/)
 - [MIT's Center for Advanced Visual Studies](http://act.mit.edu/cavs)
+- [Teardown Library](https://teardownlibrary.com/), a lending library in SF and Boston for product design by [Baukunst Collective](https://baukunst.co/collective)
 
 # Reading List
 
