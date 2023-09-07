@@ -41,7 +41,7 @@ i is less than 5
 You can chain `else if` statements to an `if` as many times as you like, or not at all. Sometimes, for simple and long chained conditionals, a `switch` statement might be more appropriate:
 
 ```js
-switch (payGrade) {
+switch (pay_grade) {
   case 31:
     return 41489;
   case 32:
@@ -144,7 +144,49 @@ def functionName(parameter1, parameter2):
 ```
 
 # Objects
-An object
+
+An object is a thing in your program which has essential has variables of its own, called properties or members.
+
+```js
+point1 = {x: 5, y: 25}
+point2 = {x: 0, y: -1, normalized: false}
+
+console.log(point1.x - point2.x);
+console.log(point2.normalized);
+```
+results in the following output
+```
+5
+false
+```
+
+## Classes 
+
+In some languages, objects are typed with classes. For example, an object may be a specific job position, have properties like salary, sick leave, holiday allocation, employer, and be of a class called Job.
+
+```py
+class Job:
+  def __init__(self, pay_grade, sick_leave, holiday_leave, employer):
+    self.salary = getSalary(pay_grade)
+    self.sick_leave = sick_leave
+    self.holiday_leave = holiday_leave
+    self.employer = employer
+
+myJob = new Job(31, 5, 25, 'RCA')
+```
+which is equivalent to
+```js
+class Job {
+  constructor(payGrade, sickLeave, holidayLeave, employer) {
+    self.payGrade = payGrade;
+    self.sickLeave = sickLeave;
+    self.holidayLeave = holidayLeave;
+    self.employer = employer;
+  }
+}
+
+myJob = new Job(31, 5, 25, 'RCA')
+```
 
 # Footnotes
 † An excellent criticism of the noun focused programming found in object oriented languages can be found on [Steve Yegge's blog](https://steve-yegge.blogspot.com/2006/03/execution-in-kingdom-of-nouns.html)
