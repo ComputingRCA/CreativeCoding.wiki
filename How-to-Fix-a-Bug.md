@@ -4,7 +4,7 @@
 If there is an error code or error text, search it on StackOverflow or any search engine. Remove any personal information from the error text if necessary, as things like your username will be considered part of the search and result in many fewer results. You may also want to remove your own user input for the same reason.
 
 i.e. if you have the following output
-```
+```py
 >>> os.opendir('/Users/mngyuan/Downloads/jnches-single-pay-spine-2023-24.pdf')
 Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
@@ -12,7 +12,7 @@ AttributeError: module 'os' has no attribute 'opendir'
 >>> 
 ```
 you should search
-```
+```py
 AttributeError: module 'os' has no attribute 'opendir'
 ```
 
