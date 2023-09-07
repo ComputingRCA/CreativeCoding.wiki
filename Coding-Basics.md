@@ -178,10 +178,10 @@ which is equivalent to
 ```js
 class Job {
   constructor(payGrade, sickLeave, holidayLeave, employer) {
-    self.payGrade = payGrade;
-    self.sickLeave = sickLeave;
-    self.holidayLeave = holidayLeave;
-    self.employer = employer;
+    this.payGrade = payGrade;
+    this.sickLeave = sickLeave;
+    this.holidayLeave = holidayLeave;
+    this.employer = employer;
   }
 }
 
