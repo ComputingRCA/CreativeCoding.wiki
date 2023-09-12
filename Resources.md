@@ -3,11 +3,10 @@ Unless otherwise noted, all resources noted here are free.
 # Reading
 
 ## Theory
-
+- [Software for Artists: Building Better Realities](https://monoskop.org/images/a/a4/Software_for_Artists_Book_Building_Better_Realities_2020.pdf) published by ARE.na, The Creative Independent, Pioneer Works
+- [Live Coding: A User's Manual](https://static.livecodingbook.toplap.org/books/livecoding.pdf) published by MIT Press
 
 ## Programming
-- [Live Coding: A User's Manual](https://static.livecodingbook.toplap.org/books/livecoding.pdf) published by MIT Press
-- [Software for Artists: Building Better Realities](https://monoskop.org/images/a/a4/Software_for_Artists_Book_Building_Better_Realities_2020.pdf) published by ARE.na, The Creative Independent, Pioneer Works
 - [Aesthetic Programming](https://www.aesthetic-programming.net/) by Open Humanities Press
 - [The Book of Shaders](https://thebookofshaders.com/), an interactive introduction to shaders
 - [Introduction to TouchDesigner eBook](https://nvoid.gitbooks.io/introduction-to-touchdesigner/content/)
