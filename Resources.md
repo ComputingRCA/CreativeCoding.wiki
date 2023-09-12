@@ -2,13 +2,19 @@ Unless otherwise noted, all resources noted here are free.
 
 # Reading
 
-- [Live Coding: A User's Manual](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/13770/oa.epub) by MIT Press
+- [Live Coding: A User's Manual](https://static.livecodingbook.toplap.org/books/livecoding.pdf) published by MIT Press
+- [Software for Artists: Building Better Realities](https://monoskop.org/images/a/a4/Software_for_Artists_Book_Building_Better_Realities_2020.pdf) published by ARE.na, The Creative Independent, Pioneer Works
 - [The Book of Shaders](https://thebookofshaders.com/), an interactive introduction to shaders
 - [Introduction to TouchDesigner eBook](https://nvoid.gitbooks.io/introduction-to-touchdesigner/content/)
+
+## Free Libraries
+
+- [Library Stack](https://www.librarystack.org/)
 
 # Courses
 
 - [Programming MAX: Structuring Interactive Software for Digital Arts](https://online.stanford.edu/courses/sohs-ymusic0003-programming-max-structuring-interactive-software-digital-arts) by Stanford University
+- [Building MAX for Live Devices](https://www.ableton.com/en/packs/building-max-devices/) by Ableton
 
 # Files & Snippets
 
