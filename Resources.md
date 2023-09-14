@@ -18,6 +18,7 @@ Unless otherwise noted, all resources noted here are free.
 ## Free Libraries
 
 - [Library Stack](https://www.librarystack.org/)
+- [Teardown Library](https://teardownlibrary.com/), a lending library in SF and Boston for product design by [Baukunst Collective](https://baukunst.co/collective)
 
 # Courses
 
