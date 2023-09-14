@@ -3,8 +3,12 @@ Unless otherwise noted, all resources noted here are free.
 # Reading
 
 ## Theory
+- [Software for Artists Book: Untethering the Web](https://willakoerner.com/project/software-for-artists-book-untethering-the-web) published by ARE.na, The Creative Independent, Pioneer Works
 - [Software for Artists: Building Better Realities](https://monoskop.org/images/a/a4/Software_for_Artists_Book_Building_Better_Realities_2020.pdf) published by ARE.na, The Creative Independent, Pioneer Works
 - [Live Coding: A User's Manual](https://static.livecodingbook.toplap.org/books/livecoding.pdf) published by MIT Press
+
+## Practice
+- [Critical Coding Cookbook: Intersectional Feminist Approaches to Teaching and Learning](https://criticalcode.recipes/) from Parsons
 
 ## Programming
 - [Aesthetic Programming](https://www.aesthetic-programming.net/) by Open Humanities Press
