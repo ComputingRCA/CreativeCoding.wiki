@@ -2,6 +2,8 @@
 
 https://www.kimchiandchips.com/works/halo/
 
+https://www.impracticaldevices.com/volume-3/
+
 https://www.interaliamag.org/interviews/jim-campbell/
 
 https://whitney.org/collection/works/20588
