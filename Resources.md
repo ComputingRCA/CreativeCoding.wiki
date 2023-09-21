@@ -13,6 +13,8 @@ Unless otherwise noted, all resources noted here are free.
 ## Programming
 - [Aesthetic Programming](https://www.aesthetic-programming.net/) by Open Humanities Press
 - [The Book of Shaders](https://thebookofshaders.com/), an interactive introduction to shaders
+- [Generative Design 2nd Edition](http://www.generative-gestaltung.de/2/), an introduction to computational art with p5.js examples and exercises
+- [Analog Algorithm](https://analog-algorithm.com/), a coffee table book of interesting procedural drawings
 - [Introduction to TouchDesigner eBook](https://nvoid.gitbooks.io/introduction-to-touchdesigner/content/)
 
 ## Free Libraries
