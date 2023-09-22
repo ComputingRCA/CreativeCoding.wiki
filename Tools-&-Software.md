@@ -41,14 +41,15 @@
 ## Visual coding
 
 - MaxMSP
-- PureData
+- PureData (but use PlugData instead because it feels like MaxMSP a bit
 
 ## Music Production
 
 - Ableton
-- VCV Rack
+- [Cardinal (free vcv rack)](https://github.com/DISTRHO/Cardinal)
+- [Fadr](https://fadr.com/)
 
-# [Spatial Audio](https://github.com/XRRCA/SpatLab/wiki)
+# [Spatial Audio](https://github.com/XRRCA/SpatLab/wiki/Resources)
 
 # Visual
 
