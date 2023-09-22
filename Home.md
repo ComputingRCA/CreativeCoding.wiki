@@ -28,3 +28,4 @@ An overview of different focuses of creative coding...
 - [Resources](Resources)
 - [Tools & Software](Tools-&-Software)
 - [Technical Support](Technical-Support)
+- [Computing vs Coding](Computing-vs-Coding)
