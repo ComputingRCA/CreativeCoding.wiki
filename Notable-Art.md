@@ -1,14 +1,16 @@
 # Artists & Artworks
 
-https://www.kimchiandchips.com/works/halo/
+[Halo](https://www.kimchiandchips.com/works/halo/) by Kimchi and Chips
 
-https://www.impracticaldevices.com/volume-3/
+[Book of Impractical Musical Devices](https://www.impracticaldevices.com/volume-3/) by Yann Seznec
 
-https://www.interaliamag.org/interviews/jim-campbell/
+[Jim Campbell](https://www.interaliamag.org/interviews/jim-campbell/)
 
-https://whitney.org/collection/works/20588
+[Super Mario Clouds](https://whitney.org/collection/works/20588) by Cory Arcangel
 
-https://www.tate.org.uk/art/artists/nam-june-paik-6380
+[Nam June Paik](https://www.tate.org.uk/art/artists/nam-june-paik-6380)
+
+[Electronicos Fantasticos](https://www.youtube.com/watch?v=bOfpQt4KFCc)
 
 # Schools & Collectives
 
