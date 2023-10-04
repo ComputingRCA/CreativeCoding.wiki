@@ -26,6 +26,7 @@ Unless otherwise noted, all resources noted here are free.
 
 - [Programming MAX: Structuring Interactive Software for Digital Arts](https://online.stanford.edu/courses/sohs-ymusic0003-programming-max-structuring-interactive-software-digital-arts) by Stanford University
 - [Building MAX for Live Devices](https://www.ableton.com/en/packs/building-max-devices/) by Ableton
+- [Learn p5.js](https://www.codecademy.com/learn/learn-p5js) by Codecademy
 
 # Files & Snippets
 
