@@ -43,3 +43,8 @@ Unless otherwise noted, all resources noted here are free.
 
 - [Visualizing Sound: A Beginner’s Guide to Using TouchDesigner with Live](https://www.ableton.com/en/blog/visualizing-sound-a-beginners-guide-to-using-touchdesigner-with-live/)
 - [TouchDesigner example files with YouTube tutorials](https://github.com/exsstas/TD-tutorials)
+
+# Community
+
+- [Creative Applications](https://www.creativeapplications.net/), paid
+- [TRCC](https://timrodenbroeker.de/), paid
