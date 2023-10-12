@@ -3,7 +3,7 @@ Unless otherwise noted, all resources noted here are free.
 # Reading
 
 ## Theory
-- [Software for Artists Book: Untethering the Web](https://willakoerner.com/project/software-for-artists-book-untethering-the-web) published by ARE.na, The Creative Independent, Pioneer Works
+- [Software for Artists Book: Untethering the Web](https://willakoerner.com/project/software-for-artists-book-untethering-the-web) published by ARE.na, The Creative Independent, Pioneer Works, paid
 - [Software for Artists: Building Better Realities](https://monoskop.org/images/a/a4/Software_for_Artists_Book_Building_Better_Realities_2020.pdf) published by ARE.na, The Creative Independent, Pioneer Works
 - [Live Coding: A User's Manual](https://static.livecodingbook.toplap.org/books/livecoding.pdf) published by MIT Press
 
@@ -14,10 +14,10 @@ Unless otherwise noted, all resources noted here are free.
 - [Aesthetic Programming](https://www.aesthetic-programming.net/) by Open Humanities Press
 - [The Book of Shaders](https://thebookofshaders.com/), an interactive introduction to shaders
 - [Generative Design 2nd Edition](http://www.generative-gestaltung.de/2/), an introduction to computational art with p5.js examples and exercises
-- [Analog Algorithm](https://analog-algorithm.com/), a coffee table book of interesting procedural drawings
+- [Analog Algorithm](https://analog-algorithm.com/), a coffee table book of interesting procedural drawings, paid
 - [Introduction to TouchDesigner eBook](https://nvoid.gitbooks.io/introduction-to-touchdesigner/content/)
 
-## Free Libraries
+## Libraries
 
 - [Library Stack](https://www.librarystack.org/)
 - [Teardown Library](https://teardownlibrary.com/), a lending library in SF and Boston for product design by [Baukunst Collective](https://baukunst.co/collective)
