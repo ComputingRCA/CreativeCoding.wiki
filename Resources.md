@@ -19,6 +19,7 @@ Unless otherwise noted, all resources noted here are free.
 
 ## Libraries
 
+- [Anna's Archive](https://annas-archive.org/), a document & book & article search engine
 - [Library Stack](https://www.librarystack.org/)
 - [Teardown Library](https://teardownlibrary.com/), a lending library in SF and Boston for product design by [Baukunst Collective](https://baukunst.co/collective)
 
@@ -30,6 +31,7 @@ Unless otherwise noted, all resources noted here are free.
 
 # Files & Snippets
 
+- [The Algorithms](https://the-algorithms.com/), a library of code snippets for algorithms in many languages
 - [Shadertoy2TD](https://derivative.ca/community-post/asset/shadertoy2td-convert-shadertoy-url-touchdesigner-network/67490), a tool for converting GLSL shaders from Shadertoy into TouchDesigner networks
 
 # Fonts
