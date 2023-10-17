@@ -1,8 +1,8 @@
 # Artists & Artworks
 
-[Halo](https://www.kimchiandchips.com/works/halo/) by Kimchi and Chips
-
 [Book of Impractical Musical Devices](https://www.impracticaldevices.com/volume-3/) by Yann Seznec
+
+[data-verse 1/2/3](https://copenhagencontemporary.org/en/yet-it-moves-read-online/) by Ryoji Ikeda
 
 [Jim Campbell](https://www.interaliamag.org/interviews/jim-campbell/)
 
@@ -11,6 +11,8 @@
 [Nam June Paik](https://www.tate.org.uk/art/artists/nam-june-paik-6380)
 
 [Electronicos Fantasticos](https://www.youtube.com/watch?v=bOfpQt4KFCc)
+
+[Halo](https://www.kimchiandchips.com/works/halo/) by Kimchi and Chips
 
 [Symphony in Acid](https://ksawerykomputery.pl/works/symphony-in-acid#submissions) by Ksawery Kirklewski
 
