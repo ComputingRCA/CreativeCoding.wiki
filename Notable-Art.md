@@ -12,6 +12,8 @@
 
 [Electronicos Fantasticos](https://www.youtube.com/watch?v=bOfpQt4KFCc)
 
+[Symphony in Acid](https://ksawerykomputery.pl/works/symphony-in-acid#submissions) by Ksawery Kirklewski
+
 # Schools & Collectives
 
 - [UAL Creative Computing Institute](https://www.arts.ac.uk/creative-computing-institute)
