@@ -36,6 +36,13 @@ Unless otherwise noted, all resources noted here are free.
 
 # Tools & Assets
 
+## Datasets
+
+- [Our World in Data](https://ourworldindata.org)
+- [NYC Open Data](https://opendata.cityofnewyork.us/), data from the open data initiative of New York City
+- [data.gov.uk](https://www.data.gov.uk/), the UK's open data
+- [Data is Plural](https://www.data-is-plural.com/archive/), a weekly dataset newsletter
+
 ## Tools
 
 - [12ft.io](http://12ft.io/), a tool for bypassing article paywalls
