@@ -1,17 +1,5 @@
 # Troubleshooting
 
-## Rubberduck debugging
-
-Read out your code, _aloud_, to a rubber duck and explain how it works. Often, we internalize our goal and how we want our code to work, and we lose track of how it's really working and how it should work. Speaking aloud can dispel this discrepancy, but it _has_ to be aloud, otherwise you'll still be in your mental world with your bug.
-
-## Deleting code
-
-One of the easiest ways to find some code which is causing an issue is deleting out code and running the program again - if the issue is gone, the deleted code was part of the issue, if it isn't, delete some more and try again. As you hone in on the part of the code that's causing the problem, it makes sense to delete less and less code to get a more accurate idea of which code is buggy.
-
-## Printing debug statements
-
-You can print out variables and their values to the console in javascript, i.e. `console.log(...)` and with `print(...)` in python. Often printing out simple statements in areas of your code you're not sure are being reached is an easy way to see if that code is running, like adding a `console.log('API result was not empty')` to make sure the part of the code with the API result not empty is running. It might feel silly but this is called a _sanity check_, a simple check of your assumptions.
-
 ## Searching the internet
 If there is an error code or error text, search it on StackOverflow or any search engine. Remove any personal information from the error text if necessary, as things like your username will be considered part of the search and result in many fewer results. You may also want to remove your own user input for the same reason.
 
