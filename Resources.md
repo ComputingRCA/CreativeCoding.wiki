@@ -63,5 +63,9 @@ Unless otherwise noted, all resources noted here are free.
 # Community
 
 - [Creative Applications](https://www.creativeapplications.net/), paid
-- [TRCC](https://timrodenbroeker.de/), paid
 - [Lecture series on Creative Coding](https://www.youtube.com/playlist?list=PLgtKAOz6PaHugBGfX-SjBFRyMsdnp6LsW) from the Geneva University of Art and Design
+
+## Instructors
+
+- [Gorilla Sun](https://www.gorillasun.de/)
+- [Tim Rodenbroeker](https://timrodenbroeker.de/), paid
