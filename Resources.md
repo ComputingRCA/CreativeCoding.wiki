@@ -19,6 +19,7 @@ Unless otherwise noted, all resources noted here are free.
 - [Generative Design 2nd Edition](http://www.generative-gestaltung.de/2/), an introduction to computational art with p5.js examples and exercises
 - [Analog Algorithm](https://analog-algorithm.com/), a coffee table book of interesting procedural drawings, paid
 - [Introduction to TouchDesigner eBook](https://nvoid.gitbooks.io/introduction-to-touchdesigner/content/)
+- [The Nature of Code](https://natureofcode.com/) by Dan Shiffman of The Coding Train
 
 ## Libraries
 
